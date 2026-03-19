@@ -75,50 +75,50 @@ Interesado en sistemas escalables, arquitecturas distribuidas y soluciones aplic
 
 ---
 
-## Formación Técnica 2025
+## Formación Técnica 2021 - 2026
 
-### Módulo 1 – Fundamentos
+### Fundamentos
 
-- Introducción a Java (37h)  
-- PostgreSQL (11h)  
+- Introducción a Java  
+- PostgreSQL 
 - Testing con JUnit y Mockito  
-- Maven (8h)  
-- Git y GitHub (4h)  
-- Caso Práctico Módulo 1  
+- Maven
+- Git y GitHub  
+  
 
 ---
 
-### Módulo 2 – Java Avanzado y Arquitectura
+### Java Avanzado y Arquitectura
 
 - Java Avanzado  
-- Programación Funcional: Lambdas y Streams (15h)  
-- Introducción a la Arquitectura de Software (6h 30m)  
-- Caso Práctico Módulo 2  
+- Programación Funcional: Lambdas y Streams  
+- Introducción a la Arquitectura de Software 
+  
 
 ---
 
-### Módulo 3 – Spring Boot y Arquitectura Empresarial
+### Spring Boot y Arquitectura Empresarial
 
 - Spring Boot  
 - Spring Data JPA en profundidad  
-- APIs REST (12h)  
-- Arquitecturas avanzadas (14h)  
+- APIs REST 
+- Arquitecturas avanzadas
 - Principios de diseño SOLID  
 - Spring Boot Tests  
-- Testing de REST APIs con Postman (6h 30m)  
+- Testing de REST APIs con Postman 
 - OpenAPI y Swagger  
-- Caso Práctico Módulo 3  
+ 
 
 ---
 
-### Módulo 4 – Arquitectura Reactiva y Microservicios
+### Arquitectura Reactiva y Microservicios
 
-- Project Reactor (17h)  
+- Project Reactor 
 - Spring WebFlux  
 - Kafka  
 - Microservicios con Spring Boot  
 - Integración con AWS  
-- Caso Práctico Módulo 4  
+ 
 
 ---
 
